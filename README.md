@@ -22,7 +22,7 @@ This tutorial outlines the process of assigning Roles to user accounts in Entra 
 <p>
  <img width="1550" height="658" alt="Screenshot 2026-06-28 at 5 32 43 PM" src="https://github.com/user-attachments/assets/9093b227-a109-4001-af8a-e682227e7f9f" />
 </p>
-<p>Assigned User Administrator Role and Directory Readers Role to user Chris Walker.</p>
+<p>Assigned User Administrator Role and Directory Readers Role to user Chris Greene.</p>
 <br />
 
 <p>
