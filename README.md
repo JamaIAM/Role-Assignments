@@ -15,7 +15,7 @@ This tutorial outlines the process of assigning Roles to user accounts in Entra 
 
 <h2>Operating Systems Used</h2>
 
-- Windows 11
+- macOS Sequoia
 
 <h2>Assigning Roles</h2>
 
